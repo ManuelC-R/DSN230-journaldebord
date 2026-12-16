@@ -9,7 +9,7 @@ En ce qui concerne les exercices en classe, j'ai apprivoisé les différentes fo
 
 <img width="500" alt="MakeCode2" src="https://github.com/user-attachments/assets/1388e79e-4055-4f17-855f-a12144184f8e" />
 
-*Image d'illustration fictive et stylisée du programme de gamme. La vraie capture du programme est ci-dessous.*
+*Image d'illustration stylisée du programme de gamme. La vraie capture du programme est ci-dessous.*
 
 <img width="500" alt="MakeCode(Gammes)" src="https://github.com/user-attachments/assets/d2f126c1-c2d7-4d91-b9cb-fb6e5dc0d3aa" />
 
