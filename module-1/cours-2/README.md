@@ -3,7 +3,7 @@
 ## Ce que j'ai fait
 Pour le cours 2, je suis arrivé avec la suite de mon projet de gamme du cours 1. J'avais programmé le Circuit Playground Express de façon à ce qu'il joue des gammes ascendantes et descendantes à l'aide des boutons A et B. J'avais également prévu un support visuel pour présenter le projet.
 
-En ce qui concerne les exercices en classe, j'ai apprivoisé les différentes fonctions de MakeCode, ainsi que les variables, les structures if-else, les boucles while, etc. Je n'ai pas, à proprement parler, sauvegardé mon exploration durant ce cours, mais je vais tout de même inclure des fichiers MakeCode que j'ai retrouvés sur mon ordinateur, datés du 24 septembre. Le fichier MakeCode contenant le projet de gamme est également inclus.
+En ce qui concerne les exercices en classe, j'ai apprivoisé les différentes fonctions de MakeCode, ainsi que les variables, les structures if-else, les boucles while, etc. Je n'ai pas, à proprement parler, sauvegardé mon exploration durant ce cours, mais je vais tout de même inclure des fichiers MakeCode que j'ai retrouvés, datés du 24 septembre. Le fichier MakeCode contenant le projet de gamme est également inclus.
 
 ## Projet de gamme
 
