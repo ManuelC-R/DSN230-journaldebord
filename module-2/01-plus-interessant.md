@@ -3,7 +3,7 @@
 <img width="500" alt="Capture d’écran, le 2026-12-15 à 23 17 27" src="https://github.com/user-attachments/assets/51c2767f-22db-413b-9977-1877ca4935af" />
 
 ## Un module où tout était nouveau
-Au niveau du module 2, il n'y a pas une notion qui m'a intéressé plus qu'une autre, dans le sens où tout était intéressant et tout était nouveau pour moi : la platine de prototypage, l'ESP32, les servomoteurs, la communication entre le Circuit Playground Express et l'ESP32, et même les API.
+Au niveau du module 2, il n'y a pas une notion qui m'a intéressé plus qu'une autre, dans le sens où tout était intéressant et tout était nouveau pour moi : le breadboard, l'ESP32, les servomoteurs, la communication entre le Circuit Playground Express et l'ESP32, et même les API.
 
 
 <img width="500" alt="Module 2 (2)" src="https://github.com/user-attachments/assets/2ec1fc05-5463-4257-9b16-2e02a89687e1" />
