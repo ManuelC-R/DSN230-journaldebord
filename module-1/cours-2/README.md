@@ -1,4 +1,4 @@
-# Cours 2 – Design spéculatif, Open-source, MakeCode: variables, if-else, while loop. Installation de Arduino. 
+# Cours 2 – Design spéculatif, open-source, MakeCode: variables, if-else, while loop. Installation de Arduino. 
 
 ## Ce que j'ai fait
 Pour le cours 2, je suis arrivé avec la suite de mon projet de gamme du cours 1. J'avais programmé le Circuit Playground Express de façon à ce qu'il joue des gammes ascendantes et descendantes à l'aide des boutons A et B. J'avais également prévu un support visuel pour présenter le projet.
