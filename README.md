@@ -1,5 +1,5 @@
 # Journal de bord – DSN230
-Manuel Clément-Robillard · ÉTS · Automne 2026
+
 
 Journal de bord du cours DSN230. Documentation des modules 1, 2 et 3.
 
