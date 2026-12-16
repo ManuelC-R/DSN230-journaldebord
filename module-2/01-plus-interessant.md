@@ -11,7 +11,7 @@ Au niveau du module 2, il n'y a pas une notion qui m'a intéressé plus qu'une a
 ## Les surfaces déformables et la « soft robotics »
 J'ai particulièrement apprécié la partie sur les surfaces déformables et sur la « soft robotics ». J'ai trouvé fascinant de voir comment une simple donnée de capteur peut être transformée en mouvement par un servomoteur, puis en déformation d'un matériau grâce à un mécanisme (levier, bras, fil tiré, etc.). Le même mouvement ne produit d'ailleurs pas le même effet selon le matériau utilisé : papier, aluminium, tissu ou plastique réagissent tous différemment.
 
-La partie sur les actionneurs pneumatiques m'a aussi beaucoup impressionné. Avec une pompe, une valve et une chambre en polyéthylène thermosoudée, on peut faire gonfler et dégonfler une forme, et jouer avec la géométrie, les plis, les contraintes et le temps pour qu'elle se plie, s'enroule ou se soulève. J'aimais beaucoup la texture et le fini des matériaux utilisés dans les exemples qu'on nous a montrés.
+La partie sur les actionneurs pneumatiques m'a aussi beaucoup impressionné. Avec une pompe, une valve et une chambre en polyéthylène thermosoudée, on peut faire gonfler et dégonfler une forme, et jouer avec la géométrie, les plis, les contraintes et le temps pour qu'elle se plie, s'enroule ou se soulève. J'aimais beaucoup la texture et le fini des matériaux utilisés dans les exemples qu'on nous a montrés dans le powerpoint.
 
 
 <img width="500" alt="Capture d’écran, le 2026-12-15 à 23 19 35" src="https://github.com/user-attachments/assets/b5bed4e1-b160-4a23-8ee1-cd6898051188" />
