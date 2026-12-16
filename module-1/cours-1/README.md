@@ -1,4 +1,4 @@
-# Cours 1 – MakeCode et Circuit Playground Express
+# Cours 1 – Introduction à l'électricité, à Circuit Playground Express et à MakeCode
 
 <img src="MakeCode.png" width="500">
 
