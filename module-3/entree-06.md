@@ -14,7 +14,7 @@ Entre le 3 et le 10 décembre, nous avons imprimé notre dernière version de L'
 Le soir de la présentation, nous avons reçu des commentaires que nous allons définitivement garder en tête pour la suite :
 - Pour la prochaine fois, présenter un prototype final de l'objet comme il devrait être si il était commercialisé ;
 - placer les composantes électroniques à côté de l'objet, pour ne pas avoir à les intégrer dans son design et ainsi, imprimer des tonnes de version différentes en impression 3D ;
-- développer différentes versions selon le public visé (grandes surfaces, particuliers, etc.).
+- développer différentes versions selon le public visé (grandes surfaces, particuliers, etc.). On pourrait changer de fleur (ex : Lotus = Asie, Jasmin = Moyen-Orient, Érable = Québec)
 
 ## Réflexion
 Ça a été super de recevoir ces commentaires, et nous sommes ressortis avec l'envie de poursuivre notre projet. On croise les doigts pour la suite des choses !
