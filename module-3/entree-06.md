@@ -17,4 +17,4 @@ Le soir de la présentation, nous avons reçu des commentaires que nous allons d
 - développer différentes versions selon le public visé (grandes surfaces, particuliers, etc.).
 
 ## Réflexion
-Ça a été super de recevoir ces commentaires, et nous sommes ressortis avec l'envie de poursuivre notre projet. Reste à voir si ça se concrétisera, mais on croise les doigts !
+Ça a été super de recevoir ces commentaires, et nous sommes ressortis avec l'envie de poursuivre notre projet. On croise les doigts pour la suite des choses !
