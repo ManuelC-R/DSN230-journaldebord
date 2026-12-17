@@ -1,4 +1,4 @@
-# Entrée 1 – 22 octobre 2026 – Le point de départ
+# Entrée 1 – Le point de départ
 
 <img width="500" alt="Capture d’écran, le 2026-12-16 à 00 03 42" src="https://github.com/user-attachments/assets/336b0609-f6e2-42a1-8045-05a41597fe84" />
 
