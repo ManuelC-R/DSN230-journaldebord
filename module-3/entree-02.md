@@ -1,4 +1,4 @@
-# Entrée 2 – 22 octobre 2026 – Du micro-habitat à un objet mobile
+# Entrée 2 – Du micro-habitat à un objet mobile
 
 <img width="500" alt="Croquis ÉDS" src="https://github.com/user-attachments/assets/b8a358be-3072-4255-9288-b02cff99de6e" />
 
