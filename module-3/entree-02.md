@@ -7,7 +7,7 @@
 <img width="500" alt="Micro-Habitat" src="https://github.com/user-attachments/assets/ee6781f0-98c8-422d-aee5-34d517763ead" />
 
 ## Où en était le projet
-Le 22 octobre, nous avons poursuivi notre processus d'idéation. À ce stade, nous souhaitions que notre nénuphar, L'Écho du sol, soit directement relié à une sorte de micro-habitat qui lui servirait de base.
+Nous avons poursuivi notre processus d'idéation. À ce stade, nous souhaitions que notre nénuphar, L'Écho du sol, soit directement relié à une sorte de micro-habitat qui lui servirait de base.
 
 ## Ce que nous avons fait
 Pour visualiser rapidement nos idées, nous avons utilisé Copilot afin de générer plusieurs rendus à partir des croquis que nous avions préalablement réalisés. Cette étape nous a permis de comparer différentes formes et de mieux nous projeter dans l'objet final. Nous avons notamment exploré l'idée d'un micro-habitat en forme de « beigne », au centre duquel reposerait la feuille de nénuphar, et qu'on pourrait retirer facilement.
